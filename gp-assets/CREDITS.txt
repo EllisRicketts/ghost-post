@@ -1,0 +1,36 @@
+Ghost Post bundled assets — all from Poly Haven (https://polyhaven.com), licensed CC0 1.0.
+
+HDRIs:
+  Aarfontein Sunrise — Dario Barresi — https://polyhaven.com/a/aarfontein_sunrise
+  Adams Place Bridge — Andreas Mischok — https://polyhaven.com/a/adams_place_bridge
+  Afrikaans Church Interior — Dimitrios Savva; Jarod Guest — https://polyhaven.com/a/afrikaans_church_interior
+  Aircraft Workshop 01 — Oliksiy Yakovlyev — https://polyhaven.com/a/aircraft_workshop_01
+  Alps Field — Andreas Mischok — https://polyhaven.com/a/alps_field
+  Bank Vault — Dimitrios Savva; Jarod Guest — https://polyhaven.com/a/bank_vault
+  Boiler Room — Oliksiy Yakovlyev — https://polyhaven.com/a/boiler_room
+  Brown Photostudio 02 — Sergej Majboroda — https://polyhaven.com/a/brown_photostudio_02
+  Burnt Warehouse — Sergej Majboroda — https://polyhaven.com/a/burnt_warehouse
+  Castle Zavelstein Cellar — Andreas Mischok — https://polyhaven.com/a/castle_zavelstein_cellar
+  Cobblestone Street Night — Greg Zaal; Jenelle van Heerden — https://polyhaven.com/a/cobblestone_street_night
+  Colorful Studio — Sergej Majboroda — https://polyhaven.com/a/colorful_studio
+  Cyclorama Hard Light — Sergej Majboroda — https://polyhaven.com/a/cyclorama_hard_light
+  Dresden Station Night — Greg Zaal — https://polyhaven.com/a/dresden_station_night
+  Ferndale Studio 06 — Dimitrios Savva; Greg Zaal — https://polyhaven.com/a/ferndale_studio_06
+  Ferndale Studio 11 — Dimitrios Savva; Greg Zaal — https://polyhaven.com/a/ferndale_studio_11
+
+Textures:
+  Aerial Grass Rock — Rob Tuytel — https://polyhaven.com/a/aerial_grass_rock
+  Aerial Rocks 02 — Rob Tuytel — https://polyhaven.com/a/aerial_rocks_02
+  Blue Metal Plate — Rob Tuytel — https://polyhaven.com/a/blue_metal_plate
+  Box Profile Metal Sheet — Amal Kumar — https://polyhaven.com/a/box_profile_metal_sheet
+  Brushed Concrete  — Dario Barresi; Dimitrios Savva — https://polyhaven.com/a/brushed_concrete
+  Burned Ground 01 — Rob Tuytel — https://polyhaven.com/a/burned_ground_01
+  Castle Brick 07 — Rob Tuytel — https://polyhaven.com/a/castle_brick_07
+  Castle Wall Slates — Rob Tuytel — https://polyhaven.com/a/castle_wall_slates
+  Cliff Side — James Ray Cock; Jenelle van Heerden; Dario Barresi — https://polyhaven.com/a/cliff_side
+  Concrete Floor Worn 001 — Dimitrios Savva; Rico Cilliers — https://polyhaven.com/a/concrete_floor_worn_001
+  Concrete Panels — Amal Kumar — https://polyhaven.com/a/concrete_panels
+  Concrete Wall 008 — Dario Barresi; Charlotte Baglioni — https://polyhaven.com/a/concrete_wall_008
+  Container Side — Dimitrios Savva — https://polyhaven.com/a/container_side
+
+Models (Poly Haven, CC0): Marble bust, Lion head, Bull head, Horse head, Horse statue

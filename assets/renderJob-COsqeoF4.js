@@ -1,0 +1,1 @@
+function e(e,t){return Math.ceil(e/t)}export{e as t};
