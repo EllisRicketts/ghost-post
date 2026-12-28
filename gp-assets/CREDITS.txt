@@ -33,4 +33,16 @@ Textures:
   Concrete Wall 008 — Dario Barresi; Charlotte Baglioni — https://polyhaven.com/a/concrete_wall_008
   Container Side — Dimitrios Savva — https://polyhaven.com/a/container_side
 
+Fetched directly:
+  Marble 01 — Rob Tuytel — https://polyhaven.com/a/marble_01
+  Monastery Stone Floor — Amal Kumar — https://polyhaven.com/a/monastery_stone_floor
+  Medieval Blocks 05 — Rob Tuytel — https://polyhaven.com/a/medieval_blocks_05
+  Gothic Statue — Benny Weimer — https://polyhaven.com/a/gothic_statue
+  Brass Candleholders — Tina — https://polyhaven.com/a/brass_candleholders
+
 Models (Poly Haven, CC0): Marble bust, Lion head, Bull head, Horse head, Horse statue
+
+Ghost Intelligence (optional download, not included in the app):
+  llama.cpp b13759, MIT licence, the ggml authors — https://github.com/ggml-org/llama.cpp
+  LLVM OpenMP runtime (inside the Windows engine), Apache 2.0 with LLVM exceptions — https://openmp.llvm.org
+  Qwen3 4B and Qwen3 1.7B, Apache 2.0, Alibaba Cloud — https://huggingface.co/Qwen
