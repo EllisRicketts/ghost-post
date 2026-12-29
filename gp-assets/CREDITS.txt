@@ -42,6 +42,12 @@ Fetched directly:
 
 Models (Poly Haven, CC0): Marble bust, Lion head, Bull head, Horse head, Horse statue
 
+Statues and figures made for Ghost Post (cut, hollowed and carved by scripts/sculpt):
+  Dream Reliquary: The Philosopher from Marble Bust 01 and The Lion Guardian from Lion Head (Poly Haven, CC0, listed above)
+  Dream Reliquary: Oracle, Monarch, Sentinel, Colossus and Titan; Data Apparition: the head and the figure. All start from Human Base Meshes 1.4.1,
+  Blender Studio, CC0 - Dan Ulrich, Julien Kaspar, Paul Kotelevets, Tonatiuh de San Julian - https://www.blender.org/download/demo-files/
+  The Raven, the wings, crown, armour, plinths and small buildings are our own shapes
+
 Ghost Intelligence (optional download, not included in the app):
   llama.cpp b13759, MIT licence, the ggml authors — https://github.com/ggml-org/llama.cpp
   LLVM OpenMP runtime (inside the Windows engine), Apache 2.0 with LLVM exceptions — https://openmp.llvm.org
